@@ -1,3 +1,5 @@
+## READY FOR REVIEW
+
 # nlp-05-web-documents
 
 [![Python 3.14](https://img.shields.io/badge/python-3.14%2B-blue?logo=python)](pyproject.toml)
